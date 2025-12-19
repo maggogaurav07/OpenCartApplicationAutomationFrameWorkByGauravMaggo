@@ -1,0 +1,63 @@
+20:40:18 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Workspace\Automation\OpenCartProject\CrossBrowserTesting.xml
+
+20:40:29 [TestNG-tests-1] INFO  testCases.TC001_AccountRegistration - ******Starting TC001_AccountRegistration**********
+20:40:30 [TestNG-tests-1] INFO  testCases.TC001_AccountRegistration - **clicked on My Account Link***
+20:40:30 [TestNG-tests-1] INFO  testCases.TC001_AccountRegistration - **clicked on Register Link***
+20:40:30 [TestNG-tests-1] INFO  testCases.TC001_AccountRegistration - **Providing customer details..***
+20:40:33 [TestNG-tests-1] INFO  testCases.TC001_AccountRegistration - **Validating Expected Message***
+20:40:43 [TestNG-tests-2] INFO  testCases.TC001_AccountRegistration - ******Starting TC001_AccountRegistration**********
+20:40:44 [TestNG-tests-2] INFO  testCases.TC001_AccountRegistration - **clicked on My Account Link***
+20:40:44 [TestNG-tests-2] INFO  testCases.TC001_AccountRegistration - **clicked on Register Link***
+20:40:44 [TestNG-tests-2] INFO  testCases.TC001_AccountRegistration - **Providing customer details..***
+20:40:46 [TestNG-tests-2] INFO  testCases.TC001_AccountRegistration - **Validating Expected Message***
+20:42:25 [main] DEBUG org.testng.TestNG - suiteXmlPath: "C:\Workspace\Automation\OpenCartProject\CrossBrowserTesting.xml"
+20:42:26 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Workspace\Automation\OpenCartProject\CrossBrowserTesting.xml
+
+20:42:36 [TestNG-tests-1] INFO  testCases.TC001_AccountRegistration - ******Starting TC001_AccountRegistration**********
+20:42:36 [TestNG-tests-1] INFO  testCases.TC001_AccountRegistration - **clicked on My Account Link***
+20:42:38 [TestNG-tests-1] INFO  testCases.TC001_AccountRegistration - **clicked on Register Link***
+20:42:38 [TestNG-tests-1] INFO  testCases.TC001_AccountRegistration - **Providing customer details..***
+20:42:40 [TestNG-tests-1] INFO  testCases.TC001_AccountRegistration - **Validating Expected Message***
+20:42:48 [TestNG-tests-2] INFO  testCases.TC001_AccountRegistration - ******Starting TC001_AccountRegistration**********
+20:42:49 [TestNG-tests-2] INFO  testCases.TC001_AccountRegistration - **clicked on My Account Link***
+20:42:50 [TestNG-tests-2] INFO  testCases.TC001_AccountRegistration - **clicked on Register Link***
+20:42:50 [TestNG-tests-2] INFO  testCases.TC001_AccountRegistration - **Providing customer details..***
+20:42:52 [TestNG-tests-2] INFO  testCases.TC001_AccountRegistration - **Validating Expected Message***
+21:26:36 [main] DEBUG org.testng.TestNG - suiteXmlPath: "C:\Workspace\Automation\OpenCartProject\master.xml"
+21:26:37 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Workspace\Automation\OpenCartProject\master.xml
+
+21:26:57 [main] INFO  testCases.TC001_AccountRegistration - ******Starting TC001_AccountRegistration**********
+21:27:08 [main] ERROR testCases.TC001_AccountRegistration - ***Finished***
+21:27:35 [main] DEBUG org.testng.TestNG - suiteXmlPath: "C:\Workspace\Automation\OpenCartProject\master.xml"
+21:27:35 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Workspace\Automation\OpenCartProject\master.xml
+
+21:27:43 [main] INFO  testCases.TC001_AccountRegistration - ******Starting TC001_AccountRegistration**********
+21:27:43 [main] INFO  testCases.TC001_AccountRegistration - **clicked on My Account Link***
+21:27:44 [main] INFO  testCases.TC001_AccountRegistration - **clicked on Register Link***
+21:27:44 [main] INFO  testCases.TC001_AccountRegistration - **Providing customer details..***
+21:27:46 [main] INFO  testCases.TC001_AccountRegistration - **Validating Expected Message***
+22:56:25 [main] DEBUG org.testng.TestNG - suiteXmlPath: "C:\Workspace\Automation\OpenCartProject\testng.xml"
+22:56:26 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Workspace\Automation\OpenCartProject\testng.xml
+
+22:56:52 [main] DEBUG org.testng.TestNG - suiteXmlPath: "C:\Workspace\Automation\OpenCartProject\testng.xml"
+22:56:53 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Workspace\Automation\OpenCartProject\testng.xml
+
+23:00:50 [main] DEBUG org.testng.TestNG - suiteXmlPath: "C:\Workspace\Automation\OpenCartProject\master.xml"
+23:00:51 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Workspace\Automation\OpenCartProject\master.xml
+
+23:01:01 [main] INFO  testCases.TC002_LoginTest - ******Starting TC2_loginTest**********
+23:01:02 [main] INFO  testCases.TC002_LoginTest - **clicked on My Account Link***
+23:01:03 [main] INFO  testCases.TC002_LoginTest - **clicked on login Link***
+23:01:06 [main] INFO  testCases.TC002_LoginTest - ***Finished TC002***
+23:05:37 [main] DEBUG org.testng.TestNG - suiteXmlPath: "C:\Workspace\Automation\OpenCartProject\master.xml"
+23:05:38 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Workspace\Automation\OpenCartProject\master.xml
+
+23:05:42 [main] INFO  testCases.TC002_LoginTest - ******Starting TC2_loginTest**********

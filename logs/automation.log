@@ -1,0 +1,39 @@
+20:49:43 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /_rels/.rels
+20:49:43 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/_rels/workbook.xml.rels
+20:49:43 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+20:49:43 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /_rels/.rels
+20:49:43 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/_rels/workbook.xml.rels
+20:49:43 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+20:49:43 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /_rels/.rels
+20:49:43 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/_rels/workbook.xml.rels
+20:49:43 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+20:49:43 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /_rels/.rels
+20:49:43 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/_rels/workbook.xml.rels
+20:49:43 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+20:49:43 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /_rels/.rels
+20:49:43 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/_rels/workbook.xml.rels
+20:49:43 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+20:49:43 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /_rels/.rels
+20:49:43 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/_rels/workbook.xml.rels
+20:49:43 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+20:49:43 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /_rels/.rels
+20:49:43 [main] INFO  testCases.TC003_LoginDDT - *****Startiung TC003_LogonDDT**
+20:49:44 [main] INFO  testCases.TC003_LoginDDT - **clicked on My Account Link***
+20:49:45 [main] INFO  testCases.TC003_LoginDDT - **clicked on login Link***
+20:49:57 [main] INFO  testCases.TC003_LoginDDT - ***Finished TC003***
+20:49:57 [main] INFO  testCases.TC003_LoginDDT - *****Startiung TC003_LogonDDT**
+20:49:57 [main] INFO  testCases.TC003_LoginDDT - **clicked on My Account Link***
+20:49:58 [main] INFO  testCases.TC003_LoginDDT - **clicked on login Link***
+20:50:11 [main] INFO  testCases.TC003_LoginDDT - ***Finished TC003***
+20:50:11 [main] INFO  testCases.TC003_LoginDDT - *****Startiung TC003_LogonDDT**
+20:50:11 [main] INFO  testCases.TC003_LoginDDT - **clicked on My Account Link***
+20:50:11 [main] INFO  testCases.TC003_LoginDDT - **clicked on login Link***
+20:50:13 [main] INFO  testCases.TC003_LoginDDT - ***Finished TC003***
+20:50:13 [main] INFO  testCases.TC003_LoginDDT - *****Startiung TC003_LogonDDT**
+20:50:13 [main] INFO  testCases.TC003_LoginDDT - **clicked on My Account Link***
+20:50:14 [main] INFO  testCases.TC003_LoginDDT - **clicked on login Link***
+20:50:25 [main] INFO  testCases.TC003_LoginDDT - ***Finished TC003***
+20:50:25 [main] INFO  testCases.TC003_LoginDDT - *****Startiung TC003_LogonDDT**
+20:50:25 [main] INFO  testCases.TC003_LoginDDT - **clicked on My Account Link***
+20:50:26 [main] INFO  testCases.TC003_LoginDDT - **clicked on login Link***
+20:50:36 [main] INFO  testCases.TC003_LoginDDT - ***Finished TC003***
